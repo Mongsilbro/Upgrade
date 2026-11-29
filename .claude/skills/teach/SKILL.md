@@ -1,6 +1,6 @@
 ---
 name: teach
-description: Use when the user wants to learn a topic over several sessions ("teach me X", "X 공부하고 싶어"), not for a one-off explanation.
+description: Use when the user wants to learn a topic over several sessions ("X 공부하고 싶어"), not for a one-off explanation.
 ---
 
 # Teach

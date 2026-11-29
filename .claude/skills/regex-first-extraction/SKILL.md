@@ -7,6 +7,8 @@ description: Use when writing code that extracts fields from text (forms, invoic
 
 Adapted from [affaan-m/ECC](https://github.com/affaan-m/ECC) (`skills/regex-vs-llm-structured-text`, MIT, © 2026 Affaan Mustafa). Condensed and reworded; see `UPGRADES.md`.
 
+Validating or storing the extracted names, dates, money, or addresses: `real-world-inputs`.
+
 ## Choose
 
 - **Format mostly consistent and repeating** → start with regex (or a real parser for structured formats like CSV, JSON, HTML). If it covers nearly everything, stop there.
