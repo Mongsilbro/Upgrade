@@ -1,6 +1,6 @@
 ---
 name: grounded-answers
-description: 'Use when answering from or summarizing long documents the user supplied (법령, 보고서, PDF). Law citations: `korean-law-citation`.'
+description: 'Use when answering from long documents the user supplied (법령, 보고서, PDF). Citations: `korean-law-citation`.'
 ---
 
 # Grounded answers from long documents

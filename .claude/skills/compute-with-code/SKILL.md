@@ -1,9 +1,11 @@
 ---
 name: compute-with-code
-description: 'Use when an answer needs numbers derived from given figures (합계, 증감률, 비율, 기간). Sourcing figures: `gov-report`.'
+description: 'Use when an answer needs numbers derived from given figures (합계, 증감률, 비율, 기간).'
 ---
 
 # Compute with code, not in your head
+
+Related: `gov-report` (where figures come from).
 
 Ideas from Gao et al., *PAL: Program-aided Language Models*, 2022 (arXiv:2211.10435); Chen et al., *Program of Thoughts Prompting*, 2022 (arXiv:2211.12588); Dziri et al., *Faith and Fate: Limits of Transformers on Compositionality*, 2023 (arXiv:2305.18654). Written from scratch; no text reused.
 

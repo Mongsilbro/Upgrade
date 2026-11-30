@@ -1,6 +1,6 @@
 ---
 name: dated-facts
-description: "Use when stating facts that change over time (현직자, 최신 버전·통계, 현행 금액·제도) or dates counted from today."
+description: "Use when stating facts that change over time (현직자, 최신 버전·통계, 현행 제도) or dates counted from today."
 ---
 
 # Dated Facts

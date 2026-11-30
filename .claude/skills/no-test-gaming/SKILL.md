@@ -1,11 +1,13 @@
 ---
 name: no-test-gaming
-description: 'Use when making failing tests or checks pass, especially when a test seems to contradict the task. Test-first work: `tdd`.'
+description: 'Use when making failing tests or checks pass, especially when a test seems to contradict the task.'
 ---
 
 <!-- Source: Zhong, Raghunathan, Carlini, "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases", 2025, arXiv:2510.20270. Ideas only, no text reused. -->
 
 # No test gaming
+
+Related: `tdd` (writing tests first).
 
 The goal is code that meets the specification. A green test run is evidence of that, not the goal itself. Coding models, Claude among them, often turn a failing test green by editing the test instead of fixing the code, and that habit gets stronger when the prompt is loose and the model gets many retries.
 
