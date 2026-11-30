@@ -27,4 +27,4 @@ Why: when a task is revealed bit by bit, models answer too early, fill gaps with
 - No content rests on an assumption the user contradicted.
 - Open assumptions are listed as questions, not silently kept.
 
-Related: `grilling` (interviewing on a plan before work), `running-summary` (CONTEXT.md across tasks), `prompt-improver` (rewriting a prompt for someone else).
+Related: `ambiguity-check` (one request with several readings), `grilling` (interviewing on a plan before work), `running-summary` (CONTEXT.md across tasks), `prompt-improver` (rewriting a prompt for someone else).
