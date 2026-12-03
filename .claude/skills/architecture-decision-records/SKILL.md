@@ -1,6 +1,6 @@
 ---
 name: architecture-decision-records
-description: Use when recording a decision or ADR, choosing between technical alternatives, or asked why code is built a certain way.
+description: Use when recording a decision or ADR, choosing between technical alternatives, or asked why code is built as it is.
 ---
 
 # Architecture Decision Records

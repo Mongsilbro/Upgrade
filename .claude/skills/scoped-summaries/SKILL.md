@@ -1,6 +1,6 @@
 ---
 name: scoped-summaries
-description: "Use when summarizing study or report findings or writing 시사점. Quoting long documents: `grounded-answers`."
+description: "Use when summarizing study or report findings or writing 시사점. Quoting: `grounded-answers`."
 ---
 
 # Scoped summaries of findings

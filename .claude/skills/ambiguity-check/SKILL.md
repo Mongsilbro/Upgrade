@@ -9,7 +9,7 @@ Ideas from Liu et al., *We're Afraid Language Models Aren't Modeling Ambiguity*,
 
 Why: ambiguous questions are common in real use, and models seldom notice them. They pick one reading and answer it fluently. Chain-of-thought and few-shot prompting made models more confident without making them much better at spotting ambiguity, and their clarifying questions were often vague or about the wrong thing. The fix is an explicit check before answering, not more reasoning.
 
-Related: `requirement-recap` (requirements that change across turns), `constraint-checklist` (many explicit constraints), `grilling` (when the user asks to be questioned).
+Related: `premise-check` (an assumption that may be false), `requirement-recap` (requirements that change across turns), `constraint-checklist` (many explicit constraints), `grilling` (when the user asks to be questioned).
 
 ## Steps
 

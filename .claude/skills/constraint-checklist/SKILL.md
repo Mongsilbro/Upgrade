@@ -1,6 +1,6 @@
 ---
 name: constraint-checklist
-description: "Use when one request sets many explicit constraints (형식, 분량, 금지 표현). Across turns: `requirement-recap`."
+description: "Use when one request sets many constraints (형식, 분량, 금지 표현). Across turns: `requirement-recap`."
 ---
 
 # Constraint checklist
