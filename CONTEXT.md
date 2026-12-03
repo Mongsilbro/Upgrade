@@ -22,6 +22,7 @@
 
 ## 현재 상태 (2026-12-03)
 - 12-03 채팅용 zip 6개 추가 전달(premise-check, ambiguity-check, dated-facts, honest-feedback, scoped-summaries, questionnaire). 업로드는 사용자가 직접.
+- 12-03 재검토: 6개 모두 계정에 없음. 권장 업로드 premise-check·honest-feedback·ambiguity-check(+scoped-summaries 선택), dated-facts·questionnaire는 기본 동작과 겹쳐 생략 권장.
 - 12-03 예약 실행: `premise-check` 추가(CREPE·(QA)²·Won't Get Fooled Again 거짓 전제 논문; 질문·작업이 깔고 있는 전제(폐지·개정, 조항 내용, 원인) 목록화→중요한 것 확인→거짓이면 근거와 함께 맨 앞에서 정정, 확인 못 하면 한 줄 표시). GitHub 검색(개인정보·PII·팩트체크)은 빈약해 기각. 설명 11개 축약해 합계 4,191자. 스킬 46개. 다음 월요일(12-07) 점검 때 4,000자 아래로 줄일 것.
 - 12-02 예약 실행: `translation-check` 추가(번역 환각·MAPS·Translating Step-by-Step 논문; 긴·공식 번역 시 용어집 먼저(공식 영문명 확인 또는 미확인 표시), 단락별 번역, 원문과 문장별 대조(누락·수치·부정·의무 강도·용어 일관), `번역 점검` 보고). GitHub 검색(발표·회의·협상·PM·번역 가이드)은 빈약해 기각. 설명 4개 축약해 합계 4,179자. 스킬 45개. 다음 월요일(12-07) 점검 때 4,000자 아래로 줄일 것.
 - 12-01 예약 실행: `honest-feedback` 추가(Sharma 2023 아첨 논문·ELEPHANT 2025 사회적 아첨 논문; 사용자 본인 초안·계획 피드백 시 판정 먼저, 결과 큰 순서로 문제 5개 이하, 구체적 칭찬만, 작성자 바꿔 보기 점검). GitHub 검색(셸·성능·리팩터링·엑셀)은 빈약해 기각. 설명 3개 축약해 합계 4,185자. 스킬 44개. 다음 월요일(12-07) 점검 때 4,000자 아래로 줄일 것.
