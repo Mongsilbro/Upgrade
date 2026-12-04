@@ -20,7 +20,8 @@
 - 더 나은 방향이 있으면 항상 짧게 제안(매일 보고 끝에도 한 줄). 11-20: 사용자가 제시한 방법도 그대로 하지 말고 대안과 비교해 더 나은 안을 먼저 제시.
 - 브랜치: `claude/daily-opensource-learning-5d8y9d` (저장소 기본 브랜치). PR 만들지 않음.
 
-## 현재 상태 (2026-12-03)
+## 현재 상태 (2026-12-04)
+- 12-04 예약 실행: `stats-check` 추가(StatQA·Corr2Cause·CLadder 논문; 데이터 분석·효과 해석 시 데이터 특성표 먼저, 방법마다 이유, 효과크기+구간+n, 주장마다 `연관`/`인과` 표시(인과는 설계 근거 필수), `통계 점검` 보고). GitHub 검색(SQL·차트·오류 메시지·README)은 빈약해 기각. 설명 6개 축약해 합계 4,199자. 스킬 47개. 다음 월요일(12-07) 점검 때 4,000자 아래로 줄일 것.
 - 12-03 채팅용 zip 6개 추가 전달(premise-check, ambiguity-check, dated-facts, honest-feedback, scoped-summaries, questionnaire). 업로드는 사용자가 직접.
 - 12-03 재검토: 6개 모두 계정에 없음. 권장 업로드 premise-check·honest-feedback·ambiguity-check(+scoped-summaries 선택), dated-facts·questionnaire는 기본 동작과 겹쳐 생략 권장.
 - 12-03 예약 실행: `premise-check` 추가(CREPE·(QA)²·Won't Get Fooled Again 거짓 전제 논문; 질문·작업이 깔고 있는 전제(폐지·개정, 조항 내용, 원인) 목록화→중요한 것 확인→거짓이면 근거와 함께 맨 앞에서 정정, 확인 못 하면 한 줄 표시). GitHub 검색(개인정보·PII·팩트체크)은 빈약해 기각. 설명 11개 축약해 합계 4,191자. 스킬 46개. 다음 월요일(12-07) 점검 때 4,000자 아래로 줄일 것.

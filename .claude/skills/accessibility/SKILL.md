@@ -1,6 +1,6 @@
 ---
 name: accessibility
-description: Use when building or reviewing UI code or when accessibility, a11y, ARIA, contrast, or screen readers come up.
+description: Use when building or reviewing UI code, or when a11y, ARIA, contrast, or screen readers come up.
 ---
 
 # Accessibility (WCAG 2.2 AA)
