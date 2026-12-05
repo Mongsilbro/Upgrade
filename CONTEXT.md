@@ -21,6 +21,7 @@
 - 브랜치: `claude/daily-opensource-learning-5d8y9d` (저장소 기본 브랜치). PR 만들지 않음.
 
 ## 현재 상태 (2026-12-04)
+- 12-05 예약 실행: `run-dont-trace` 추가(CRUXEval·REval 논문; 주어진 코드의 출력·동작을 말할 때 머릿속 추적 대신 최소 조각을 실행해 관찰 결과 인용, 못 돌리면 "미검증" 표시). GitHub 검색(단위 테스트·test oracle)은 빈약해 기각. 설명 9개 축약해 합계 4,154자. 스킬 48개. 12-07(월) 점검 때 4,000자 아래로 줄일 것.
 - 12-04 예약 실행: `stats-check` 추가(StatQA·Corr2Cause·CLadder 논문; 데이터 분석·효과 해석 시 데이터 특성표 먼저, 방법마다 이유, 효과크기+구간+n, 주장마다 `연관`/`인과` 표시(인과는 설계 근거 필수), `통계 점검` 보고). GitHub 검색(SQL·차트·오류 메시지·README)은 빈약해 기각. 설명 6개 축약해 합계 4,199자. 스킬 47개. 다음 월요일(12-07) 점검 때 4,000자 아래로 줄일 것.
 - 12-03 채팅용 zip 6개 추가 전달(premise-check, ambiguity-check, dated-facts, honest-feedback, scoped-summaries, questionnaire). 업로드는 사용자가 직접.
 - 12-03 재검토: 6개 모두 계정에 없음. 권장 업로드 premise-check·honest-feedback·ambiguity-check(+scoped-summaries 선택), dated-facts·questionnaire는 기본 동작과 겹쳐 생략 권장.

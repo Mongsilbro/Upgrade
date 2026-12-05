@@ -1,6 +1,6 @@
 ---
 name: module-design
-description: Use when designing a module's interface, adding an abstraction layer or wrapper, or placing a seam.
+description: Use when designing a module interface, an abstraction layer, wrapper, or seam.
 ---
 
 # Module design

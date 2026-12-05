@@ -1,6 +1,6 @@
 ---
 name: retro
-description: Use when asked for a retrospective on a session or how future agent runs in this repo could go better.
+description: Use when asked for a retrospective on a session or how future agent runs could improve.
 ---
 
 # Retro

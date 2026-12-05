@@ -1,6 +1,6 @@
 ---
 name: regex-first-extraction
-description: Use when writing code that extracts fields from text (forms, invoices, logs) and choosing regex vs an LLM.
+description: Use when writing code that extracts fields from text (forms, invoices, logs), regex or LLM.
 ---
 
 # Regex-First Extraction
