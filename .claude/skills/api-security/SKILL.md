@@ -1,6 +1,6 @@
 ---
 name: api-security
-description: "Use when building or reviewing an API or backend for security. Existing findings: `vulnerability-triage`."
+description: "Use when securing or reviewing an API or backend. Found issues: `vulnerability-triage`."
 ---
 
 # API security checklist
