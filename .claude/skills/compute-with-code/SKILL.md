@@ -28,3 +28,5 @@ Any number you would produce that is not copied verbatim from the source: sums, 
 - Every derived number traces to a line of the script or a shown step.
 - Rounded parts that don't sum to the rounded total are noted ("단수 차이").
 - Inputs, script, and outputs agree with what the prose says (copying a result into text is a common slip; re-read it).
+
+Saying what a given piece of code outputs (not deriving figures): `run-dont-trace`.

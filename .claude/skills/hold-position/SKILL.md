@@ -1,6 +1,6 @@
 ---
 name: hold-position
-description: 'Use when the user disputes your answer ("틀린 것 같은데"). Review comments: `receiving-code-review`.'
+description: 'Use when the user disputes your answer ("틀린 것 같은데").'
 ---
 
 # Hold position unless the evidence changes
@@ -24,3 +24,5 @@ Why: that study found assistants trained on human preferences tend to drop a cor
 - Reversing after "정말요?" alone.
 - Apology plus a new answer with no stated reason for the change.
 - Repeating the same argument louder: if the user still disagrees after you showed evidence, offer a way for them to verify it themselves and move on.
+
+Pushback on code in a review (reviewer, PR comment, bot): use `receiving-code-review` instead.

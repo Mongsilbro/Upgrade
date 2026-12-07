@@ -1,6 +1,6 @@
 ---
 name: pairwise-judging
-description: "Use when judging which of several drafts or answers is better (A안 vs B안). Scoring: `comparison-matrix`."
+description: "Use when judging which of several drafts or answers is better (A안 vs B안)."
 ---
 
 <!--

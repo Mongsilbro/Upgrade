@@ -1,6 +1,6 @@
 ---
 name: real-world-inputs
-description: Use when code handles names, dates, timezones, money, phones, emails, addresses, or Unicode text.
+description: Use when code handles names, dates, timezones, money, phones, addresses, or Unicode text.
 ---
 
 # Real-World Inputs

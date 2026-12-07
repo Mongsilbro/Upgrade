@@ -1,6 +1,6 @@
 ---
 name: prompt-improver
-description: Use when the user asks to improve or review a prompt for an AI (프롬프트 다듬어 줘). Advises only.
+description: Use when the user asks to improve or review a prompt for an AI (프롬프트 다듬어 줘).
 ---
 
 <!--

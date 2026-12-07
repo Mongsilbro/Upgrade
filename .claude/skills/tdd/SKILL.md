@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: "Use when working test-first (TDD) or deciding what to mock. Interfaces: `module-design`."
+description: "Use when working test-first (TDD) or deciding what to mock."
 ---
 
 # Test-Driven Development
@@ -36,3 +36,4 @@ To make boundaries easy to replace:
 3. **Refactor separately.** Clean up once tests are green, as its own step, not mixed into making a test pass.
 
 When a test fails and the fix is tempting to make in the test itself, follow `no-test-gaming`.
+Designing the interface the tests drive: `module-design`.

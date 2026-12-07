@@ -1,6 +1,6 @@
 ---
 name: grounded-answers
-description: 'Use when answering from long documents supplied (법령, 보고서, PDF). Citations: `korean-law-citation`.'
+description: 'Use when answering from long documents supplied (법령, 보고서, PDF).'
 ---
 
 # Grounded answers from long documents
@@ -26,3 +26,5 @@ When restating study or report findings, also keep each finding's scope and stre
 - 문서에 없는 부분 / 상충하는 부분 (있을 때만)
 
 Short questions about a short text (under a page or two) don't need the full shape: answer, then give the one supporting quote and its location.
+
+Citing Korean laws or articles from the document: also follow `korean-law-citation`.

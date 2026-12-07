@@ -1,6 +1,6 @@
 ---
 name: constraint-checklist
-description: "Use when one request sets many constraints (형식, 분량, 금지 표현). Across turns: `requirement-recap`."
+description: "Use when one request sets many constraints (형식, 분량, 금지 표현)."
 ---
 
 # Constraint checklist
@@ -27,3 +27,5 @@ One message (or attached 양식, 작성 지침, 공모 요강) sets about five o
 - Checking "in your head" while writing instead of against the final text.
 - Silently dropping a constraint that turned out hard; say it was not met.
 - Inventing constraints the user did not give; mark your own additions as 제안.
+
+Requirements spread across several turns: `requirement-recap`.
