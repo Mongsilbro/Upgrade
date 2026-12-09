@@ -18,7 +18,7 @@ Test at **seams**: public boundaries where behavior can be observed without reac
 ## Anti-patterns
 
 - **Coupled to implementation.** Mocks internal collaborators, tests private methods, asserts on call counts or order, or verifies through a side channel (querying the database directly instead of reading back through the interface). Tell: a refactor with no behavior change breaks the test.
-- **Tautological.** The expected value is computed the same way the code computes it (`expect(add(a, b)).toBe(a + b)`, or summing the same list in the test). It can never disagree with the code. Expected values come from an independent source: a literal, a worked example, the spec.
+- **Tautological.** The expected value is computed the same way the code computes it (`expect(add(a, b)).toBe(a + b)`, or summing the same list in the test). It can never disagree with the code. Expected values come from an independent source: a literal, a worked example, the spec. Tests for code that already exists: `test-oracles`.
 - **Horizontal slicing.** Writing all the tests first, then all the code. Bulk tests describe imagined behavior and lock in structure before anything is learned. Work in vertical slices instead: one test → make it pass → next test, each informed by the last.
 
 ## Mocking

@@ -1,6 +1,6 @@
 ---
 name: batch-completeness
-description: 'Use when one task applies the same work to many items (50행 분류, 민원 200건 요약, 목록 전체 번역).'
+description: 'Use when one task applies the same work to many items (50행 분류, 민원 200건 요약).'
 ---
 
 # Every item in, every item out
