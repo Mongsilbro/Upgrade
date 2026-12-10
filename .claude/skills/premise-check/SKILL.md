@@ -1,6 +1,6 @@
 ---
 name: premise-check
-description: 'Use when a question or task assumes a fact that may be false (폐지된 X의 대체는?, 제5조에 따르면).'
+description: 'Use when a question or task assumes a fact that may be false (폐지된 X의 대체는?).'
 ---
 
 # Premise check

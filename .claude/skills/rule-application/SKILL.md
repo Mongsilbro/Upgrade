@@ -1,6 +1,6 @@
 ---
 name: rule-application
-description: "Use when deciding whether a case meets a rule's conditions (지원 대상, 요건 충족, 규정 해당 여부)."
+description: "Use when deciding whether a case meets a rule's conditions (지원 대상, 요건 충족)."
 ---
 
 <!--

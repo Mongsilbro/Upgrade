@@ -1,6 +1,6 @@
 ---
 name: requirement-recap
-description: Use when the user adds or changes requirements across turns ("아 그리고", "그게 아니라", "하나 더").
+description: Use when the user adds or changes requirements across turns ("아 그리고", "그게 아니라").
 ---
 
 # Requirement recap

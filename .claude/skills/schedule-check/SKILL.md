@@ -1,6 +1,6 @@
 ---
 name: schedule-check
-description: 'Use when making a schedule or timeline under date rules (추진일정, 회의 배정, 출장 일정).'
+description: 'Use when making a schedule or timeline under date rules (추진일정, 회의 배정).'
 ---
 
 # Schedule check: generate, then verify with code

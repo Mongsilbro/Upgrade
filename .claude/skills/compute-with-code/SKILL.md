@@ -30,3 +30,4 @@ Any number you would produce that is not copied verbatim from the source: sums, 
 - Inputs, script, and outputs agree with what the prose says (copying a result into text is a common slip; re-read it).
 
 Saying what a given piece of code outputs (not deriving figures): `run-dont-trace`.
+Figures pulled from a database or dataframe by a query: `sql-answer-check`.
