@@ -1,6 +1,6 @@
 ---
 name: delegate-free-ai
-description: "Unprompted, hand self-contained low-risk sub-tasks to free OpenRouter models. No private content."
+description: "Unprompted, hand self-contained low-risk sub-tasks to free OpenRouter models."
 ---
 
 # Delegate to Free AI

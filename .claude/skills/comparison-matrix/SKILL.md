@@ -1,6 +1,6 @@
 ---
 name: comparison-matrix
-description: Use when scoring options or other organizations' cases on shared criteria (비교표, 벤치마킹).
+description: Use when scoring options or others' cases on shared criteria (비교표, 벤치마킹).
 ---
 
 <!--

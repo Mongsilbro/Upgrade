@@ -1,6 +1,6 @@
 ---
 name: honest-feedback
-description: "Use when the user asks for feedback on their own draft or plan (이거 어때?). Pushback: `hold-position`."
+description: "Use when the user asks for feedback on their own draft or plan (이거 어때?)."
 ---
 
 # Honest feedback on the user's own work
