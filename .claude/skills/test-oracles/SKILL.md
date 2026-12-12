@@ -30,3 +30,5 @@ End with one line:
 - [ ] Expected cases were written before the body was read, and each assertion has a `spec`/`derived`/`current` tag.
 - [ ] No expected value was produced by running the code under test, except those tagged `current`.
 - [ ] Every code-vs-expectation disagreement is reported as a suspected bug, not silently "fixed" in the test.
+
+Pinning current behaviour before a refactor (bugs included): use `safe-refactor`.

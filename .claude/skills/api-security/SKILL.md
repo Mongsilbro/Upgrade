@@ -1,6 +1,6 @@
 ---
 name: api-security
-description: "Use when securing or reviewing an API or backend. Findings: `vulnerability-triage`; new code: `sink-check`."
+description: "Use when securing or reviewing an API. Findings: `vulnerability-triage`; new code: `sink-check`."
 ---
 
 # API security checklist

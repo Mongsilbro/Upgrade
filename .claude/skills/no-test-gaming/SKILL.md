@@ -1,6 +1,6 @@
 ---
 name: no-test-gaming
-description: 'Use when making failing tests or checks pass, especially if a test seems to contradict the task.'
+description: 'Use when making failing tests pass, or a test seems to contradict the task.'
 ---
 
 <!-- Source: Zhong, Raghunathan, Carlini, "ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases", 2025, arXiv:2510.20270. Ideas only, no text reused. -->

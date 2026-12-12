@@ -1,6 +1,6 @@
 ---
 name: run-dont-trace
-description: "Use when saying what given code outputs or does (이 코드 결과는?, does this regex match?)."
+description: "Use when saying what given code outputs (이 코드 결과는?, does this regex match?)."
 ---
 
 # Run it, don't trace it in your head
