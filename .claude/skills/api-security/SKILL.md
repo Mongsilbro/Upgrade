@@ -1,11 +1,13 @@
 ---
 name: api-security
-description: "Use when securing or reviewing an API. Findings: `vulnerability-triage`; new code: `sink-check`."
+description: Use when securing or reviewing an API.
 ---
 
 # API security checklist
 
 Adapted from [shieldfy/API-Security-Checklist](https://github.com/shieldfy/API-Security-Checklist) `README.md` (★23k), MIT License, Copyright (c) 2017 Shieldfy. Rewritten and condensed; outdated items updated and a few common API flaws (object-level authorization, mass assignment, SSRF) added from general practice.
+
+Related: to judge whether a reported finding is real, use `vulnerability-triage`; for new code that passes outside input to shell, SQL, paths or HTML, use `sink-check`.
 
 ## How to use
 

@@ -1,6 +1,6 @@
 ---
 name: premortem
-description: "Use for a premortem of a plan or policy. Unformed ideas: `grilling`; code: `change-impact`."
+description: Use for a premortem of a plan or policy.
 ---
 
 # Premortem
@@ -15,7 +15,7 @@ A postmortem explains a failure after it happens. A premortem assumes the plan i
 - **What success means**, with a number and a date. If the plan has none, say so first: a plan that cannot visibly fail cannot be managed, and that is the first finding.
 - Optional: known limits (budget, staff, deadline) and who is lukewarm or opposed.
 
-If the plan isn't written down yet, ask for it or offer `grilling` first; don't premortem a guess.
+If the plan isn't written down yet, ask for it or offer `grilling` first; don't premortem a guess. For a risky code change, use `change-impact` instead.
 
 ## The twelve failure modes
 

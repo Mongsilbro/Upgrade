@@ -1,6 +1,6 @@
 ---
 name: database-migrations
-description: "Use when writing or reviewing a schema or data migration (backfills, rollback, zero downtime)."
+description: Use when writing or reviewing a schema or data migration.
 ---
 
 # Database migrations
