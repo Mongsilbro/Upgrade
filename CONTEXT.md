@@ -21,6 +21,7 @@
 - 브랜치: `claude/daily-opensource-learning-5d8y9d` (저장소 기본 브랜치). PR 만들지 않음.
 
 ## 현재 상태 (2026-12-08)
+- 12-14(월) 점검: 제거 없음(12-07 이후 7개 X→Y 재확인), api-security·premortem·database-migrations 설명 축약 4,191→4,045자(별도 커밋). 같은 날 `cli-design` 추가(cli-guidelines/cli-guidelines ★3.9k, CC BY-SA 4.0 → 스킬도 CC BY-SA; CLI 작성 시 stdout/stderr·종료 코드·도움말·TTY 인식 색/프롬프트·--no-input·--dry-run/--force·비밀값은 파일/stdin 점검 후 실제 실행으로 확인, `CLI 점검:` 한 줄 보고). 스킬 57개, 설명 합계 약 4,110자(다음 점검 때 4,000 아래로).
 - 12-13 예약 실행: `merge-conflicts` 추가(MergeBERT·ConGra 논문; 충돌 해결 시 zdiff3로 base 확인, 양쪽 커밋 의도 확인, 덩어리별 해결 패턴 분류, 마커·중복 검사 후 빌드/테스트, 덩어리별 표 보고). GitHub 검색(merge conflict, git workflow)은 빈약해 기각. ADR·requirement-recap 설명 축약, 합계 4,191자. 스킬 56개. 12-14(월) 점검 때 4,000자 아래로 줄일 것.
 - 12-08 예약 실행: `batch-completeness` 추가(LongGenBench 논문 2편; 같은 작업을 여러 항목(20건+)에 적용할 때 ID·건수 고정→20~30건씩 처리→입력·출력 ID 대조(누락·추가·중복)→"N건 입력, N건 처리" 보고, 제외 항목은 ID와 사유 명시). GitHub 검색(동시성·스프레드시트 감사·문서 체크리스트·코드 스멜·웹 성능)은 도구 위주·빈약해 기각, 자기 교정 논문은 `hold-position`과 중복이라 기각. 스킬 51개, 설명 합계 4,131자. 다음 월요일(12-14) 점검 때 4,000자 아래로 줄일 것.
 - 12-07(월) 점검: 제거 없음(49개 X→Y 재확인), 설명 9개 축약 4,193→3,962자(교차 참조는 본문으로, 별도 커밋). 같은 날 `rule-application` 추가(SARA 법령 추론·LegalBench·부정 처리 논문 4편; 지원 대상·요건 충족·규정 해당 여부 판단 시 규정을 AND/OR·단서(NOT)·이상/초과 연산자로 조건 트리화→조건별 ✓/✗/정보 없음→`해당/비해당/판단 보류`와 결정 조항 명시). GitHub 검색(스킬 목록·환각 탐지·git·보안 체크리스트·시각화)은 빈약해 기각. 스킬 50개, 설명 합계 4,046자.
