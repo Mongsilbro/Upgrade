@@ -1,6 +1,6 @@
 ---
 name: ambiguity-check
-description: 'Use when a term or scope in a request has several readings (작년 예산, 이번 달까지).'
+description: 'Use when a term or scope in a request has several readings (작년 예산).'
 ---
 
 # Ambiguity check

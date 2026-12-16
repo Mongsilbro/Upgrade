@@ -1,6 +1,6 @@
 ---
 name: test-oracles
-description: 'Use when writing tests for code that already exists (테스트 추가, 커버리지 올리기).'
+description: 'Use when writing tests for existing code (테스트 추가, 커버리지).'
 ---
 
 # Expected behaviour, not current behaviour

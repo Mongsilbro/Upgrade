@@ -20,7 +20,8 @@
 - 더 나은 방향이 있으면 항상 짧게 제안(매일 보고 끝에도 한 줄). 11-20: 사용자가 제시한 방법도 그대로 하지 말고 대안과 비교해 더 나은 안을 먼저 제시.
 - 브랜치: `claude/daily-opensource-learning-5d8y9d` (저장소 기본 브랜치). PR 만들지 않음.
 
-## 현재 상태 (2026-12-08)
+## 현재 상태 (2026-12-16)
+- 12-16 예약 실행: `spreadsheet-formulas` 추가(SpreadsheetBench 논문; 엑셀·한셀 수식 작성 시 프로그램·버전·채우기 방향 확인, 365 전용 함수 대체식, 빈칸·텍스트 숫자·없는 키 포함 시험 행으로 openpyxl+LibreOffice 실제 계산, `수식 점검:` 보고). GitHub 검색(기술 문서·데이터 정제·접근성·스프레드시트)은 빈약해 기각. 설명 5개 축약, 스킬 59개, 합계 4,192자. 12-21(월) 점검 때 4,000자 아래로 줄일 것.
 - 12-15 예약 실행: `perf-measure` 추가(ECCO·EffiBench 논문; 코드 최적화 요청 시 현재 출력 고정→프로파일로 병목 확인→기준 시간(5회+ 중앙값)→한 번에 하나씩 변경, 출력 동일·잡음보다 큰 개선만 유지→`성능: 기준 A → B` 보고, 측정 못 하면 미측정 명시). GitHub 검색(성능·API·로깅·관측성·리뷰·기술 부채·사고 대응) 기각: Front-End-Performance-Checklist(★17.4k MIT)는 오래되고 기본 동작과 중복. 스킬 58개, 설명 합계 4,186자. 다음 월요일(12-21) 점검 때 4,000자 아래로 줄일 것.
 - 12-14(월) 점검: 제거 없음(12-07 이후 7개 X→Y 재확인), api-security·premortem·database-migrations 설명 축약 4,191→4,045자(별도 커밋). 같은 날 `cli-design` 추가(cli-guidelines/cli-guidelines ★3.9k, CC BY-SA 4.0 → 스킬도 CC BY-SA; CLI 작성 시 stdout/stderr·종료 코드·도움말·TTY 인식 색/프롬프트·--no-input·--dry-run/--force·비밀값은 파일/stdin 점검 후 실제 실행으로 확인, `CLI 점검:` 한 줄 보고). 스킬 57개, 설명 합계 4,126자(다음 점검 때 4,000 아래로).
 - 12-13 예약 실행: `merge-conflicts` 추가(MergeBERT·ConGra 논문; 충돌 해결 시 zdiff3로 base 확인, 양쪽 커밋 의도 확인, 덩어리별 해결 패턴 분류, 마커·중복 검사 후 빌드/테스트, 덩어리별 표 보고). GitHub 검색(merge conflict, git workflow)은 빈약해 기각. ADR·requirement-recap 설명 축약, 합계 4,191자. 스킬 56개. 12-14(월) 점검 때 4,000자 아래로 줄일 것.

@@ -1,6 +1,6 @@
 ---
 name: writing-plans
-description: Use when asked for an implementation plan, or before coding a multi-step task that has a spec.
+description: Use when asked for an implementation plan, or before coding a multi-step spec.
 ---
 
 # Writing Plans
