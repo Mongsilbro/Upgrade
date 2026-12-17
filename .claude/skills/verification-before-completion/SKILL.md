@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: Use right before claiming work is done, fixed, or passing, and before committing or pushing.
+description: Use before claiming work is done or passing, and before committing or pushing.
 ---
 
 # Verification Before Completion

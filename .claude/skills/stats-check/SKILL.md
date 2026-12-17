@@ -1,6 +1,6 @@
 ---
 name: stats-check
-description: "Use when analysing data or reading figures as an effect (도입 효과, 유의성, 상관)."
+description: "Use when analysing data or reading figures as an effect (도입 효과, 유의성)."
 ---
 
 # Stats check
