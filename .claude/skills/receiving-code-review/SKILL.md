@@ -1,6 +1,6 @@
 ---
 name: receiving-code-review
-description: Use when acting on code review feedback (reviewer, PR comment, bot), before implementing it.
+description: Use when acting on code review feedback (PR comment, bot), before implementing it.
 ---
 
 # Receiving Code Review

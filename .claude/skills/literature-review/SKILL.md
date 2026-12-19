@@ -1,6 +1,6 @@
 ---
 name: literature-review
-description: Use when asked for a literature review or 선행연구, or how strong a study's evidence is.
+description: "Use when asked for a literature review (선행연구) or a study's strength of evidence."
 ---
 
 # Literature review and evidence evaluation
