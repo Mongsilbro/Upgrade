@@ -1,6 +1,6 @@
 ---
 name: grilling
-description: "Use when the user asks to be grilled on a plan or idea. Finished plans: `premortem`."
+description: "Use when the user asks to be grilled on a plan. Finished plans: `premortem`."
 ---
 
 # Grilling

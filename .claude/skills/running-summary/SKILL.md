@@ -1,6 +1,6 @@
 ---
 name: running-summary
-description: "Use in every session: read CONTEXT.md first; update it after each task."
+description: "Use in every session (read CONTEXT.md first, update it after each task) and for handoffs."
 ---
 
 # Running Summary
@@ -32,3 +32,15 @@ Update `CONTEXT.md` (create it if missing — in a repository other than this on
 ## When the chat gets long
 
 After a large task, or when the conversation has grown long, update `CONTEXT.md` and suggest in one line that the user continue in a new chat ("CONTEXT.md 읽고 이어서 해줘") or run `/compact`. Don't repeat the suggestion every turn.
+
+## When the user asks for a handoff
+
+Merged here from the former `handoff` skill (adapted from [mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/handoff`, MIT, © 2026 Matt Pocock).
+
+For a fresh agent with no access to this conversation, write the same four sections plus:
+
+- `다음 세션 목적` at the top: what the user said the next session is for (tailor the rest to it), or your best reading.
+- `## 추천 스킬`: skills from `.claude/skills/` the next agent should use, and when.
+- Link commits, files, PRs, specs and plans by path or URL; don't copy them in. Readable in a minute.
+
+If the repository has `CONTEXT.md`, update that. Otherwise save the document outside the repository (scratch directory) and give the full path; commit it only if the user wants.

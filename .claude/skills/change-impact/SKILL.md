@@ -1,6 +1,6 @@
 ---
 name: change-impact
-description: Use before a risky or wide-reaching code change (public API, schema, auth, deploy).
+description: "Use before a risky, wide-reaching code change (public API, schema, auth, deploy)."
 ---
 
 # Change Impact Analysis

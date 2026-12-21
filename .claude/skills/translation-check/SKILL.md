@@ -1,6 +1,6 @@
 ---
 name: translation-check
-description: Use when translating a document between languages (영↔한) or checking a translation.
+description: "Use when translating a document (영↔한) or checking a translation."
 ---
 
 # Translation check

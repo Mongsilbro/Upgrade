@@ -1,6 +1,6 @@
 ---
 name: writing-for-agents
-description: Use when writing or editing a skill, CLAUDE.md, AGENTS.md, or other agent instructions.
+description: "Use when writing or editing skills, CLAUDE.md, AGENTS.md, or agent instructions."
 ---
 
 # Writing for agents

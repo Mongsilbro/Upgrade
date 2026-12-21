@@ -1,6 +1,6 @@
 ---
 name: second-opinion
-description: Use when asked for a second opinion or a key conclusion needs another model's check.
+description: "Use for a second opinion, or when a key conclusion needs another model's check."
 ---
 
 # Second Opinion

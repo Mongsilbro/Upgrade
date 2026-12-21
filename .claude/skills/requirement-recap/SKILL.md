@@ -19,7 +19,7 @@ Why: when a task is revealed bit by bit, models answer too early, fill gaps with
 3. **Rebuild, don't patch.** When requirements change, regenerate the answer from the whole list, not by editing the previous answer. Then check the new answer against every list item, including ones from early turns.
 4. **Drop your own leftovers.** Delete content that came only from a `[가정]` the user has now contradicted or never confirmed and that no longer fits. Don't carry forward a detail just because an earlier answer had it.
 5. **Show the list.** Put the current list above the answer (short, 1 line per item) whenever it changed this turn. End with any `[가정]` items still open, as questions.
-6. **Offer a fresh start when it's tangled.** After many corrections, offer the list as one consolidated prompt the user can paste into a new chat (see `handoff` for bigger work).
+6. **Offer a fresh start when it's tangled.** After many corrections, offer the list as one consolidated prompt the user can paste into a new chat (see `running-summary` for bigger work).
 
 ## Done when
 

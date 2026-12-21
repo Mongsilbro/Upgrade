@@ -1,6 +1,6 @@
 ---
 name: cli-design
-description: Use when writing or reviewing a command-line tool or script that others will run.
+description: "Use when writing or reviewing a command-line tool or script others will run."
 ---
 
 # CLI design check
