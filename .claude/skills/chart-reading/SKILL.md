@@ -1,6 +1,6 @@
 ---
 name: chart-reading
-description: "Use when answering from a chart, graph, diagram or table image (그래프 수치 읽기, 캡처 표)."
+description: "Use when answering from a chart, graph, diagram or table image (캡처 표)."
 ---
 
 # Chart reading
