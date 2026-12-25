@@ -1,6 +1,6 @@
 ---
 name: audience-privacy
-description: "Use when reusing personal or confidential material for another audience (민원→사례집)."
+description: "Use when reusing personal or confidential material for a new audience (민원→사례집)."
 ---
 
 # Audience privacy
