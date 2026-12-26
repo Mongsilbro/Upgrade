@@ -7,6 +7,8 @@ description: 한국어 실무 문서(보고서, 공문, 메일)를 쓰거나 AI 
 
 출처: [leeandev/stop-slop-ko](https://github.com/leeandev/stop-slop-ko) (`plugins/stop-slop-ko`, MIT, © 2026 leeandev). 요약·재작성했고 스캔 스크립트와 자동 실행 훅은 가져오지 않았다. `UPGRADES.md` 참조.
 
+공문의 날짜·금액·항목 기호·끝 표시 형식은 `gongmun-format`.
+
 **내용·사실·숫자·근거·용어는 100% 보존하고, 어조·문장부호·상투구만 고친다.**
 
 ## 세 가지 모드

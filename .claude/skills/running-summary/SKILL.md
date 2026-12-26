@@ -1,6 +1,6 @@
 ---
 name: running-summary
-description: "Use in every session (read CONTEXT.md first, update it after each task) and for handoffs."
+description: "Every session: read CONTEXT.md first, update it after each task; also for handoffs."
 ---
 
 # Running Summary

@@ -7,6 +7,8 @@ description: 기획·정책보고서, 추진계획, 개선방안 보고서를 �
 
 출처: [commetee12-source/gov-report-skill](https://github.com/commetee12-source/gov-report-skill) (MIT, © 2026 commetee12). 대통령비서실 「보고서 작성 매뉴얼」(2005) 요지와 현직 공무원이 확정한 실무 표기 규칙을 바탕으로 한 원본을 요약·재작성했다. DOCX 빌더·검증 스크립트는 가져오지 않았다. `UPGRADES.md` 참조.
 
+보고서가 아닌 공문(기안문·시행문)의 표기 형식은 `gongmun-format`.
+
 ## 원칙
 
 1. **근거 있는 수치만.** 모든 판단과 대안에 출처·기준시점이 있는 수치를 붙인다. 거짓·추측·가공 데이터, 지어낸 출처는 쓰지 않는다. 합계·증감률·비율 같은 파생 수치는 `compute-with-code`대로 코드로 계산한다.
